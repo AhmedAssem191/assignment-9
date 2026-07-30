@@ -1,0 +1,19 @@
+{
+  "name": "user-auth-system",
+  "version": "1.0.0",
+  "description": "User authentication system with JWT",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": ["auth", "jwt", "bcrypt"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "*",
+    "jsonwebtoken": "*",
+    "express": "*",
+    "mongoose": "*"
+  }
+}
